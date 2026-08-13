@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.co.factgrid/factgrid",
+  "title": "FactGrid",
+  "description": "Reference data agents need before they write code. Dependency upgrade advisories for npm and PyPI (what breaks between two published versions, with the exact registry field and its before/after value attached), developer API schemas across 1,097 services, and electronic component specifications. Every response is Ed25519-signed and source-cited. Misses are never billed. 50 free queries per key per day, no signup; paid tiers payable per-call in USDC over x402 or from prepaid credit.",
+  "version": "1.0.0",
+  "websiteUrl": "https://factgrid.co.uk",
+  "repository": {
+    "url": "https://github.com/factgridai/factgrid",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://factgrid.co.uk/mcp"
+    }
+  ]
+}

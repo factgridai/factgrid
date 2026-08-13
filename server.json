@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "uk.co.factgrid/factgrid",
+  "name": "io.github.factgridai/factgrid",
   "title": "FactGrid",
   "description": "Reference data agents need before writing code: dependency advisories, API schemas, component specs.",
   "version": "1.0.0",
